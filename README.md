@@ -116,4 +116,8 @@ No code changes needed — just save the file and restart the app.
 ## 👤 Author
 
 **Vikas**
+<<<<<<< Updated upstream
 - GitHub: [@11iamvikas](https://github.com/11iamvikas)
+=======
+- GitHub: [@11iamvikas](https://github.com/11iamvikas)
+>>>>>>> Stashed changes
