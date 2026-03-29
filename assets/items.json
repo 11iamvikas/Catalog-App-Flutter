@@ -1,0 +1,212 @@
+[
+    {
+        "id": 1,
+        "name": "iPhone 13",
+        "image": "https://m.media-amazon.com/images/I/51fIv7uLDKL._SL500_.jpg",
+        "price": "$799",
+        "category": "Smartphone",
+        "description": "Apple's iPhone 13 delivers exceptional performance with the A15 Bionic chip, dual-camera system, and all-day battery life.",
+        "specifications": [
+            {
+                "key": "Display",
+                "value": "6.1-inch Super Retina XDR"
+            },
+            {
+                "key": "Chip",
+                "value": "A15 Bionic"
+            },
+            {
+                "key": "Camera",
+                "value": "Dual 12MP system"
+            },
+            {
+                "key": "Battery",
+                "value": "3227 mAh"
+            },
+            {
+                "key": "Storage",
+                "value": "128GB / 256GB / 512GB"
+            },
+            {
+                "key": "OS",
+                "value": "iOS 15"
+            },
+            {
+                "key": "5G",
+                "value": "Supported"
+            },
+            {
+                "key": "Weight",
+                "value": "174g"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Samsung Galaxy S22",
+        "image": "https://m.media-amazon.com/images/I/71wGLBDEsvL._AC_UF1000,1000_QL80_.jpg",
+        "price": "$699",
+        "category": "Smartphone",
+        "description": "Samsung Galaxy S22 features a stunning Dynamic AMOLED display, advanced triple-camera setup, and a compact premium design.",
+        "specifications": [
+            {
+                "key": "Display",
+                "value": "6.1-inch Dynamic AMOLED"
+            },
+            {
+                "key": "Chip",
+                "value": "Snapdragon 8 Gen 1"
+            },
+            {
+                "key": "Camera",
+                "value": "Triple 50MP + 10MP + 12MP"
+            },
+            {
+                "key": "Battery",
+                "value": "3700 mAh"
+            },
+            {
+                "key": "Storage",
+                "value": "128GB / 256GB"
+            },
+            {
+                "key": "OS",
+                "value": "Android 12"
+            },
+            {
+                "key": "5G",
+                "value": "Supported"
+            },
+            {
+                "key": "Weight",
+                "value": "167g"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "name": "MacBook Pro 14",
+        "image": "https://m.media-amazon.com/images/I/613+7m34z2L.jpg",
+        "price": "$1999",
+        "category": "Laptop",
+        "description": "The MacBook Pro with M1 Pro chip delivers exceptional CPU and GPU performance with ProMotion display technology.",
+        "specifications": [
+            {
+                "key": "Display",
+                "value": "14.2-inch Liquid Retina XDR"
+            },
+            {
+                "key": "Chip",
+                "value": "Apple M1 Pro"
+            },
+            {
+                "key": "RAM",
+                "value": "16GB / 32GB"
+            },
+            {
+                "key": "Storage",
+                "value": "512GB / 1TB / 2TB SSD"
+            },
+            {
+                "key": "Battery",
+                "value": "Up to 17 hours"
+            },
+            {
+                "key": "Ports",
+                "value": "3x Thunderbolt 4, HDMI, SD"
+            },
+            {
+                "key": "Weight",
+                "value": "1.6kg"
+            },
+            {
+                "key": "OS",
+                "value": "macOS Monterey"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Sony WH-1000XM5",
+        "image": "https://m.media-amazon.com/images/I/61BGLYEN-xL._AC_UF1000,1000_QL80_.jpg",
+        "price": "$349",
+        "category": "Headphones",
+        "description": "Industry-leading noise cancelling headphones with exceptional sound quality and up to 30 hours battery life.",
+        "specifications": [
+            {
+                "key": "Type",
+                "value": "Over-ear, Wireless"
+            },
+            {
+                "key": "Noise Cancelling",
+                "value": "Dual Noise Sensor Tech"
+            },
+            {
+                "key": "Battery",
+                "value": "30 hours"
+            },
+            {
+                "key": "Charging",
+                "value": "USB-C, 3 min = 3 hrs"
+            },
+            {
+                "key": "Driver",
+                "value": "30mm"
+            },
+            {
+                "key": "Bluetooth",
+                "value": "5.2"
+            },
+            {
+                "key": "Weight",
+                "value": "250g"
+            },
+            {
+                "key": "Foldable",
+                "value": "Yes"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "name": "iPad Air (5th Gen)",
+        "image": "https://m.media-amazon.com/images/I/71OYkps4I2L.jpg",
+        "price": "$599",
+        "category": "Tablet",
+        "description": "iPad Air with M1 chip, 10.9-inch Liquid Retina display, and USB-C connectivity.",
+        "specifications": [
+            {
+                "key": "Display",
+                "value": "10.9-inch Liquid Retina"
+            },
+            {
+                "key": "Chip",
+                "value": "Apple M1"
+            },
+            {
+                "key": "Camera",
+                "value": "12MP Wide + 12MP Ultra Wide"
+            },
+            {
+                "key": "Storage",
+                "value": "64GB / 256GB"
+            },
+            {
+                "key": "Battery",
+                "value": "Up to 10 hours"
+            },
+            {
+                "key": "Connectivity",
+                "value": "Wi-Fi 6, optional 5G"
+            },
+            {
+                "key": "Weight",
+                "value": "461g"
+            },
+            {
+                "key": "OS",
+                "value": "iPadOS 15"
+            }
+        ]
+    }
+]
